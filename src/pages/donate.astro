@@ -19,6 +19,19 @@ import Hero from '../components/Hero.astro';
     <hr />
   </section>
 
+  <section class="giving" id="giving-tuesday">
+    <div class="giving-text">
+      <p class="giving-eyebrow">#GivingTuesday · Tuesday, December&nbsp;1</p>
+      <h2>Give a small business its first yes.</h2>
+      <hr />
+      <p>Every great business starts with someone willing to say yes. This Giving Tuesday, your gift goes straight to helping AMI provide low-interest microloans, so the next Arizona entrepreneur gets the capital to open their doors.</p>
+      <a class="btn btn-green giving-btn" href="https://www.zeffy.com/en-US/donation-form/give-a-small-business-its-first-yes" target="_blank" rel="noopener">Donate on Zeffy <Icon name="arrow-up-right" /></a>
+    </div>
+    <div class="giving-photo">
+      <img src="/media/pitch-gallery-group.webp" alt="AMI members and local entrepreneurs at the December 2025 pitch competition" loading="lazy" />
+    </div>
+  </section>
+
   <SupportAmplifier />
   <section class="letter">
     <div class="letter-text">
@@ -73,6 +86,17 @@ import Hero from '../components/Hero.astro';
   .letter-photo { position: relative; min-height: 567px; }
   .letter-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; }
 
+  /* Giving Tuesday two-column strip: copy (left) | photo (right) */
+  .giving { display: grid; grid-template-columns: 1fr 1fr; margin-top: 30px; min-height: 480px; }
+  .giving-text { padding: 40px 60px 40px 74px; display: flex; flex-direction: column; }
+  .giving-eyebrow { font-family: var(--font-heading); font-size: var(--text-label); text-transform: uppercase; letter-spacing: 0.12em; color: var(--green-dark); }
+  .giving-text h2 { font-family: var(--font-avenir-heavy); font-size: var(--text-heading); line-height: 1.2; max-width: 489px; margin-top: 12px; }
+  .giving-text hr { width: 302px; margin: 4px 0 20px; border: 0; border-top: 4px solid var(--green); }
+  .giving-text p { max-width: 488px; font-family: var(--font-body); font-size: var(--text-body); line-height: 1.6; }
+  .giving-btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; width: 260px; height: 46px; margin-top: 28px; }
+  .giving-photo { position: relative; min-height: 480px; }
+  .giving-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; filter: grayscale(1); }
+
   .donation { padding: 20px 20px; }
   .donation-placeholder { width: 865px; max-width: 100%; height: 267px; margin: 0 auto; border: 1px solid #e3e3e3; background: #fcfcfc; display: flex; align-items: center; justify-content: center; font-family: var(--font-avenir-light); font-size: var(--text-body); letter-spacing: 0.08em; color: #9a9a9a; text-transform: uppercase; }
 
@@ -88,6 +112,10 @@ import Hero from '../components/Hero.astro';
     .letter-text p { font-size: var(--text-body); }
     .donate-outline { margin: 32px 0 0; }
     .letter-photo { min-height: 0; height: 60vw; max-height: 480px; }
+    .giving { grid-template-columns: 1fr; min-height: 0; }
+    .giving-text { padding: 30px 20px; }
+    .giving-text h2 { font-size: var(--text-heading); }
+    .giving-photo { min-height: 0; height: 60vw; max-height: 420px; }
     .donation-placeholder { height: 220px; }
     .tax p { font-size: var(--text-body); }
   }
