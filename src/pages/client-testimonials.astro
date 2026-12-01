@@ -6,15 +6,10 @@ import Attribution from '../components/Attribution.astro';
 import { clientQuotes } from '../data/testimonials.js';
 
 const quotes = clientQuotes;
-const stories = [
-  { image: '/media/760f7c_bcc6e75d307b442ca3d76f5b103e2a09.png', alt: 'Client testimonial: Meet Rodney, Grow Spaces LLC' },
-  { image: '/media/760f7c_70887a5da308415e9ac1ac3d3a3cb839.png', alt: 'Client testimonial quotes' },
-  { image: '/media/760f7c_2a10aaefb371445582436d726326b1a0.png', alt: 'Client testimonial from @e.villstylesyou' },
-];
 ---
 
 <Base title="Testimonials | Arizona Microcredit Initiative" description="Hear about our impact through our clients' perspectives. We will help strengthen your business basics.">
-  <ServiceIntro label="Testimonials" title="Their words.|Our proof." text="Delivering on clients' visions since 2011. Hear from the entrepreneurs we have worked with." image="/media/760f7c_3a0ca66205c147678eed0e1211bc9734.jpg" alt="AMI volunteers working with a client at a table" href="#what-our-clients-say" cta="Read their stories" />
+  <ServiceIntro label="Testimonials" title="Their words.|Our proof." text="Delivering on clients' visions since 2011. Hear from the entrepreneurs we have worked with." image="/media/760f7c_3a0ca66205c147678eed0e1211bc9734.jpg" alt="AMI volunteers working with a client at a table" href="#what-our-clients-say" cta="Read their stories" icon="arrow-down" />
 
   <section class="quotes" id="what-our-clients-say" aria-roledescription="carousel" aria-label="Client testimonials">
     <div class="quotes-inner">
@@ -22,7 +17,7 @@ const stories = [
       <div class="stage">
         {quotes.map((q, i) => (
           <figure class:list={['slide', { current: i === 0, long: q.long }]} role="group" aria-roledescription="slide" aria-label={`${i + 1} of ${quotes.length}`}>
-            <blockquote>“{q.quote}”</blockquote>
+            <blockquote>{q.summary ? q.quote : `“${q.quote}”`}</blockquote>
             <figcaption><Attribution name={q.name} role={q.role} /></figcaption>
           </figure>
         ))}
@@ -33,16 +28,6 @@ const stories = [
           {quotes.map((_, i) => <button type="button" role="tab" class:list={['dot', { current: i === 0 }]} aria-label={`Go to testimonial ${i + 1}`} aria-selected={i === 0 ? 'true' : 'false'} />)}
         </div>
         <button class="arrow next" type="button" aria-label="Next testimonial"><svg viewBox="0 0 24 24" width="20" height="20"><path d="m9 4 8 8-8 8" fill="none" stroke="currentColor" stroke-width="2.5"/></svg></button>
-      </div>
-    </div>
-  </section>
-
-  <section class="stories">
-    <div class="stories-inner">
-      <p class="kicker">MORE FROM OUR CLIENTS</p>
-      <h2>Entrepreneurs we have <span>worked with.</span></h2>
-      <div class="grid">
-        {stories.map((s) => <img src={s.image} alt={s.alt} loading="lazy" />)}
       </div>
     </div>
   </section>
@@ -88,12 +73,8 @@ const stories = [
   .dots { display: flex; gap: 10px; }
   .dot { width: 10px; height: 10px; border-radius: 50%; border: 0; padding: 0; background: #c4c4c4; cursor: pointer; }
   .dot.current { background: var(--green); }
-  .stories { background: #fff; padding: 80px 20px; }
-  .stories-inner { max-width: 1100px; margin: 0 auto; }
-  .stories h2, .cta h2 { font: 700 var(--text-heading)/1.1 var(--font-heading); letter-spacing: -.04em; margin: 18px 0 40px; color: #111; }
-  .stories h2 span, .cta h2 span { color: var(--green); }
-  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
-  .grid img { width: 100%; aspect-ratio: 1; object-fit: cover; background: var(--grey-bg); }
+  .cta h2 { font: 700 var(--text-heading)/1.1 var(--font-heading); letter-spacing: -.04em; margin: 18px 0 40px; color: #111; }
+  .cta h2 span { color: var(--green); }
   .cta { background: #111; color: #fff; padding: 80px 20px; }
   .cta-inner { max-width: 980px; margin: 0 auto; }
   .cta .kicker { color: #ccc; }
@@ -101,10 +82,8 @@ const stories = [
   .btn { display: inline-flex; gap: 45px; align-items: center; text-decoration: none; font: var(--text-label) var(--font-heading); background: var(--green); color: #111; padding: 17px 22px; }
   .btn:hover { background: #78c660; }
   @media (max-width: 700px) {
-    .quotes, .stories, .cta { padding: 52px 22px; }
+    .quotes, .cta { padding: 52px 22px; }
     blockquote { font-size: 1.5rem; }
     .slide.long blockquote { font-size: 1.1rem; line-height: 1.45; }
-    .stories h2, .cta h2 { font-size: 1.9rem; }
-    .grid { grid-template-columns: 1fr; }
-  }
+      }
 </style>
