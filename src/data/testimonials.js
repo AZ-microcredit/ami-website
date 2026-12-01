@@ -16,5 +16,5 @@ export const clientQuotes = [
 export const successQuotes = [
   { quote: 'The team over at AMI were game changers in the way we think about my company\u2019s business strategy. AMI has given me the opportunity to improve my business beyond what I ever could have imagined!', name: '', role: 'Crypt Music' },
   { quote: 'AMI was beyond helpful for a small, starting nonprofit like ours,\u201d she said. \u201cThey are like guiding stars who will do the research for you, which a small, zero-overhead organization did not have bandwidth to do. Their material was always high quality, accurate and targeted.', name: '', role: 'HerRights' },
-  { quote: 'I cannot thank you and your team enough! This has been an amazing opportunity and I am truly grateful for all of your help. I truly appreciate you guys so much. I have learned so much and am extremely excited for my business to continue growing thanks to AMI. We will definitely stay in touch!', name: '', role: 'E. Vill Image Consulting' },
+  { quote: 'I cannot thank you and your team enough! This has been an amazing opportunity and I am truly grateful for all of your help. I truly appreciate you guys so much. I have learned so much and am extremely excited for my business to continue growing thanks to AMI. We will definitely stay in touch!', name: 'Eliana Villicana', role: 'E.Vill Image Consulting' },
 ];
