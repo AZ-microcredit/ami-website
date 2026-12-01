@@ -12,7 +12,6 @@ export const clientQuotes = [
   { quote: 'I have learned so much and am extremely excited for my business to continue growing thanks to AMI.', name: 'Eliana Villicana', role: 'E.Vill Image Consulting' },
   { quote: 'I\u2019m very grateful that AMI took the time to get to know me and my business, and has allowed me to access funding through a simple and transparent process.', name: 'Soraya Sow', role: 'Fulanee' },
   { parts: ['They helped me strategize a plan to help lower cost and increase profit margin and created a spreadsheet for me...', 'WOW! I am so impressed by the team...they are extremely kind yet assertive which is great because entrepreneurs need that...'], name: 'Eboni Lacey', role: 'The Identity of She', long: true },
-  { quote: 'Without AMI, we never would have gotten the momentum necessary to get to where we are. Veggie Rebellion and our staff are eternally grateful for their dedication and belief in us.', name: 'Veggie Rebellion', role: '' },
 ];
 
 // Success-story quotes: the original page attributes these to the business only.
