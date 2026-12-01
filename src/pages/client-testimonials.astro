@@ -17,7 +17,7 @@ const quotes = clientQuotes;
       <div class="stage">
         {quotes.map((q, i) => (
           <figure class:list={['slide', { current: i === 0, long: q.long }]} role="group" aria-roledescription="slide" aria-label={`${i + 1} of ${quotes.length}`}>
-            <blockquote>{q.summary ? q.quote : `“${q.quote}”`}</blockquote>
+            <blockquote>{q.parts ? q.parts.map((t) => <span class="qp">{`“${t}”`}</span>) : (q.summary ? q.quote : `“${q.quote}”`)}</blockquote>
             <figcaption><Attribution name={q.name} role={q.role} /></figcaption>
           </figure>
         ))}
@@ -66,6 +66,8 @@ const quotes = clientQuotes;
   .slide.current { opacity: 1; visibility: visible; }
   blockquote { margin: 0; font: var(--text-heading)/1.25 var(--font-body); letter-spacing: -.01em; color: #111; }
   .slide.long blockquote { font-size: 1.5rem; line-height: 1.4; }
+  .qp { display: block; }
+  .qp + .qp { margin-top: .75em; }
   figcaption { margin: 0; }
   .controls { display: flex; align-items: center; gap: 22px; margin-top: 40px; }
   .arrow { width: 48px; height: 48px; display: grid; place-items: center; background: #111; color: #fff; border: 0; cursor: pointer; }
