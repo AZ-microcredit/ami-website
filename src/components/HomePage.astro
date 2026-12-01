@@ -9,6 +9,8 @@ import HomeBooking from './HomeBooking.astro';
 import ScrollMotion from './ScrollMotion.astro';
 import CountUp from './CountUp.astro';
 import MotionBanner from './MotionBanner.astro';
+import Attribution from './Attribution.astro';
+import { homeQuote } from '../data/testimonials.js';
 const partners = [
   { name: 'FABRIC Tempe', image: '/media/760f7c_01992304a85546a9b96fe3cd88986473.png', href: 'https://www.fabrictempe.com/' },
   { name: 'Local First Arizona', image: '/media/760f7c_3763d8cb0b95499cbe85fd64ef77c762.png', href: 'https://www.localfirstaz.com/' },
@@ -82,7 +84,7 @@ const services = [
  <HomeParallax />
  <HomeScrollEffects />
  <section class="client-story section-space"><div><p class="eyebrow">Real people. Real initiative.</p><h2>From a shared passion<br/>to a growing business.</h2><p class="serif-copy">Crypt Music’s founders came to AMI for help turning their DJ collective into a business. Together, we worked on pricing, cost analysis, and marketing. Their story reports growth in bookings, revenue, and their audience.</p><a class="text-link" href="/single-post/crypt-music-how-local-friends-converted-their-hobby-into-a-business-ami-success-story">Meet Crypt Music <Icon name="arrow-up-right" /></a></div><img src="/media/760f7c_1d1df47aa9d74eea9f9429c30b2d4490.png" alt="Crypt Music and the AMI team" loading="lazy"/></section>
- <section class="quote-section section-space"><p class="eyebrow">From our community</p><blockquote>“This is an outstanding resource for startups, I wish I would have found out about AMI earlier.”</blockquote><div><span>Clayton Pinkins<br/><small>Business education participant</small></span><a class="text-link" href="/client-testimonials">More client experiences <Icon name="arrow-up-right" /></a></div></section>
+ <section class="quote-section section-space"><p class="eyebrow">From our community</p><blockquote>“{homeQuote.quote}”</blockquote><div><Attribution name={homeQuote.name} role={homeQuote.role} /><a class="text-link" href="/client-testimonials">More client experiences <Icon name="arrow-up-right" /></a></div></section>
  <div class="partner-heading"><p class="eyebrow">Stronger, together.</p><h2>Our community partners.</h2></div>
  <MotionBanner label="Community partners" variant="partners">{partners.map(partner=><a href={partner.href} target="_blank" rel="noopener"><img src={partner.image} alt={partner.name} loading="lazy"/></a>)}</MotionBanner>
  <HomeBooking />

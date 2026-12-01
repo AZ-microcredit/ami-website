@@ -1,0 +1,12 @@
+---
+// Shared testimonial attribution: green rule, bold name, small-caps role/business.
+// Either field may be empty; empty ones are not rendered.
+interface Props { name?: string; role?: string }
+const { name = '', role = '' } = Astro.props;
+---
+<span class="t-attr">{name && <strong>{name}</strong>}{role && <span>{role}</span>}</span>
+<style>
+  .t-attr { display: flex; flex-direction: column; gap: 4px; border-left: 3px solid var(--green); padding-left: 16px; text-align: left; }
+  .t-attr strong { font: 700 var(--text-body) var(--font-heading); color: #111; letter-spacing: 0; }
+  .t-attr span { font: var(--text-label) var(--font-heading); letter-spacing: .1em; text-transform: uppercase; color: #727272; }
+</style>
