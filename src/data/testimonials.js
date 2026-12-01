@@ -8,8 +8,8 @@ export const clientQuotes = [
   { quote: 'AMI explained the entire process of obtaining 501(c)(3) status. They provided us with all the information in neat and organized ways, empowering us. We are extremely grateful to AMI, and would recommend them to all other entrepreneurs.', name: 'Nisha Rehman', role: 'Founder of Hands for Henna' },
   { quote: 'I really like the direction that the information AMI provided gives me. It makes me feel like I am on a mission!', name: 'Suzette Smith', role: 'Garden Goddess Ferments' },
   { quote: 'The AMI team was a great help in training my team on social media. I would highly recommend their talents for any entrepreneur looking to improve their social media skills.', name: 'Susan Hansen', role: '' },
-  { quote: 'Rodney loved working with AMI to further develop both his business model and his professional pitch!', name: 'Rodney', role: 'Grow Spaces LLC', summary: true },
-  { quote: 'I have learned so much and am extremely excited for my business to continue growing thanks to AMI.', name: '', role: 'E. Vill Image Consulting' },
+  { quote: 'I loved working with AMI to further develop both my business model and my professional pitch!', name: 'Rodney', role: 'Grow Spaces LLC' },
+  { quote: 'I have learned so much and am extremely excited for my business to continue growing thanks to AMI.', name: 'Eliana Villicana', role: 'E.Vill Image Consulting' },
 ];
 
 // Success-story quotes: the original page attributes these to the business only.
